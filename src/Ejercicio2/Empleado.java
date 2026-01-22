@@ -15,6 +15,8 @@ public class Empleado {
         this.salario = salario;
         this.area = area;
     }
+    //jhtgyhjyhghfghhf
+    //fdgffgfg
 
     // Getters y Setters
     public int getId() {
