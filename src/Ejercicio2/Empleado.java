@@ -17,7 +17,9 @@ public class Empleado {
     }
     //jhtgyhjyhghfghhf
     //fdgffgfg
-
+    //comiuttttt
+    
+    
     // Getters y Setters
     public int getId() {
         return id;
