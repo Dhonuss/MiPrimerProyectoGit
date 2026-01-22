@@ -10,16 +10,23 @@ public class Ejercicio1 {
 
         Scanner scanner = new Scanner(System.in);
         ArrayList<Integer> numeros = new ArrayList<>();
+        
 
         // 1. ingreso de los datos para ordenar
+        
+        
         System.out.print("Ingrese la cantidad de elementos para ordenar: ");
         int cantidad = scanner.nextInt();
+        
+        
 
         // Ingreso de los valores
         for (int i = 0; i < cantidad; i++) {
             System.out.print("Ingrese el elemento " + (i + 1) + ": ");
             numeros.add(scanner.nextInt());
         }
+        
+        
 
         // 2. Desarrollo para agregar mas elementos
         char opcion;
@@ -33,14 +40,21 @@ public class Ejercicio1 {
             }
 
         } while (opcion == 's');
+        
+        
+        
 
         // 4. Mostrar lista original
         System.out.println("\nLista original:");
         System.out.println(numeros);
 
+        
+        
         // Aplicado el Merge Sort
         ArrayList<Integer> ordenada = mergeSort(numeros);
 
+        
+        
         // La lista ordenada
         System.out.println("\nLista ordenada del menor al mayor:");
         System.out.println(ordenada);
@@ -48,6 +62,8 @@ public class Ejercicio1 {
         scanner.close();
     }
 
+    
+    
     
     // Metodo de Division del Merge Sort
      
@@ -57,6 +73,8 @@ public class Ejercicio1 {
         if (lista.size() <= 1) {
             return lista;
         }
+        
+        
 
         int mitad = lista.size() / 2;
 
@@ -66,14 +84,21 @@ public class Ejercicio1 {
         ArrayList<Integer> derecha =
                 new ArrayList<>(lista.subList(mitad, lista.size()));
 
+      
+        
+        
         // Llamadas recursivas
         izquierda = mergeSort(izquierda);
         derecha = mergeSort(derecha);
 
+        
+        
         // Mezcla
         return merge(izquierda, derecha);
     }
 
+    
+    
     
       //Método de mezcla en Merge Sort
      
@@ -83,6 +108,8 @@ public class Ejercicio1 {
         ArrayList<Integer> resultado = new ArrayList<>();
         int i = 0, j = 0;
 
+        
+        
         // Comparación y mezcla ordenada
         while (i < izquierda.size() && j < derecha.size()) {
             if (izquierda.get(i) <= derecha.get(j)) {
@@ -94,6 +121,8 @@ public class Ejercicio1 {
             }
         }
 
+        
+        
         // Agregar elementos restantes
         while (i < izquierda.size()) {
             resultado.add(izquierda.get(i));
